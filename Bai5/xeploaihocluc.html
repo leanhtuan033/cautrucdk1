@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Xếp loại học lực</title>
+</head>
+<body>
+<h1> xếp loại học lực</h1>
+<button onclick="xeploai()"> Xêp loại</button>
+<script>
+  function xeploai() {
+    var kt = Number(prompt("Điểm kiểm tra:"));
+    var gk = Number(prompt("Điểm giữa kì:"));
+    var ck = Number(prompt("Điểm cuối kì:"));
+
+    var tb = ( kt + gk + ck )/3 ;
+    var hocluc = "" ;
+
+    if (tb>=8.5){
+      hocluc = "giỏi";
+    }else if (tb>=6.5){
+      hocluc = "khá";
+    }else {
+      hocluc = "trung bình";
+    }
+    alert("Điểm trung bình: " + tb  + "Học lực: " + hocluc);
+
+  }
+</script>
+</body>
+</html>

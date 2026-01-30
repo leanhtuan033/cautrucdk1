@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tìm số lớn nhất trong 3 số</title>
+</head>
+<body>
+<h1> Tìm số lớn nhất trong 3 số </h1>
+<button onclick="timMax()">Tìm</button>
+
+<script>
+  function timMax() {
+    var a = Number(prompt("Nhập số a:"));
+    var b = Number(prompt("Nhập số b:"));
+    var c = Number(prompt("Nhập số c:"));
+
+    var max = a;
+
+    if (b > max) {
+      max = b;
+    }
+    if (c > max) {
+      max = c;
+    }
+
+    alert("Số lớn nhất là: " + max);
+  }
+</script>
+</body>
+</html>

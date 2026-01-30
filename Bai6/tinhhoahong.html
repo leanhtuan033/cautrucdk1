@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tính hoa hồng dựa trên doanh số</title>
+</head>
+<body>
+<h1>Bài 6: Tính hoa hồng</h1>
+
+<button onclick="tinhHoaHong()">Tính</button>
+
+<script>
+    function tinhHoaHong() {
+        var doanhSo = Number(prompt("Nhập doanh số (đ):"));
+        var hoaHong = 0;
+
+        if (doanhSo >= 10000000) {
+            hoaHong = doanhSo * 0.05;
+        } else if (doanhSo >= 5000000) {
+            hoaHong = doanhSo * 0.04;
+        } else {
+            hoaHong = doanhSo * 0.03;
+        }
+
+        alert("Hoa hồng nhận được: " + hoaHong + " đ ");
+    }
+</script>
+
+</body>
+</html>
